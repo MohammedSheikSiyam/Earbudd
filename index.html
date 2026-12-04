@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURA — AuraPods Studio | Precision Wireless Acoustics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Top Brand Navigation -->
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a href="#overview" class="nav-brand" aria-label="AURA Home">
+          <svg class="brand-emblem" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="1.8" />
+            <circle cx="14" cy="14" r="4.5" fill="currentColor" />
+          </svg>
+          <span class="brand-wordmark">AURA</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#overview">Overview</a>
+          <a href="#highlights">Highlights</a>
+          <a href="#technology">Technology</a>
+          <a href="#lifestyle">Lifestyle</a>
+          <a href="#specs">Specs</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button id="nav-finish-pill" class="nav-finish-pill" type="button" title="Switch Finish">
+            <span id="nav-finish-dot" class="nav-finish-dot"></span>
+            <span id="nav-finish-label">Cream White</span>
+          </button>
+          <button id="btn-nav-order" class="nav-cta" type="button">
+            Order — $189
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===================================================================
+           UNIFIED STICKY 3D HERO + SCROLLYTELLING HIGHLIGHTS
+           =================================================================== -->
+      <section id="showcase-experience" class="experience-wrapper">
+        <div class="experience-grid">
+          <!-- Left Scrolling Editorial Narrative -->
+          <div class="narrative-column">
+            <!-- Hero Chapter -->
+            <div id="overview" class="hero-chapter scroll-beat" data-chapter="0">
+              <div class="hero-eyebrow">
+                <span class="eyebrow-dot"></span>
+                <span>AURAPODS STUDIO · GEN 2</span>
+              </div>
+
+              <h1 class="hero-title">
+                Silence,<br />
+                sculpted in matte.
+              </h1>
+
+              <p class="hero-description">
+                Precision-molded matte polymer earbuds with soft silicone tips,
+                gold charging contacts, and micro-perforated speaker grilles.
+                Housed in a rounded-pebble case with a flush metal hinge,
+                status LED, and USB-C port underneath.
+              </p>
+
+              <!-- Interactive Color Finish Selector -->
+              <div class="hero-control-block">
+                <div class="control-header">
+                  <span>Color Finish</span>
+                  <strong id="selected-color-name">Cream White</strong>
+                </div>
+                <div id="color-swatches" class="swatch-row"></div>
+              </div>
+
+              <!-- Interactive 3D Articulation Controls -->
+              <div class="hero-control-block">
+                <div class="control-header">
+                  <span>Interactive 3D Controls</span>
+                  <span class="mono-tag">LIVE KINEMATICS</span>
+                </div>
+                <div class="articulation-grid">
+                  <button id="btn-toggle-lid" class="action-card active" type="button">
+                    <span class="action-title">Case Lid</span>
+                    <span id="lid-state-label" class="action-state">Open</span>
+                  </button>
+                  <button id="btn-toggle-left" class="action-card" type="button">
+                    <span class="action-title">Left Earbud</span>
+                    <span id="left-state-label" class="action-state">Docked</span>
+                  </button>
+                  <button id="btn-toggle-right" class="action-card active" type="button">
+                    <span class="action-title">Right Earbud</span>
+                    <span id="right-state-label" class="action-state">Removed</span>
+                  </button>
+                  <button id="btn-toggle-both" class="action-card" type="button">
+                    <span class="action-title">Both Earbuds</span>
+                    <span id="both-state-label" class="action-state">Remove All</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Hero CTAs -->
+              <div class="hero-cta-row">
+                <button id="btn-add-to-bag" class="btn-primary" type="button">
+                  Order AuraPods — $189
+                </button>
+                <a href="#highlights" class="btn-secondary">
+                  Guided 3D Tour ↓
+                </a>
+                <button id="btn-export-glb" class="btn-ghost" type="button">
+                  Export .GLB
+                </button>
+              </div>
+            </div>
+
+            <!-- Scroll-Choreographed Highlights Chapters -->
+            <div id="highlights" class="highlights-track">
+              <article class="story-chapter scroll-beat" data-chapter="1">
+                <span class="chapter-index">01 / DESIGN &amp; HINGE</span>
+                <h2>Rounded pebble geometry. Seamless metal hinge.</h2>
+                <p>
+                  Bead-blasted matte polymer curves softly into a pocket-ready
+                  pebble silhouette. On the rear parting seam, a CNC-brushed
+                  metallic hinge articulates smoothly across 104 degrees with
+                  zero external play.
+                </p>
+                <ul class="chapter-specs">
+                  <li><span>Material</span><strong>Matte Cream, Mint, or Dark Gray ABS</strong></li>
+                  <li><span>Hinge</span><strong>Brushed Stainless Steel Barrel</strong></li>
+                </ul>
+              </article>
+
+              <article class="story-chapter scroll-beat" data-chapter="2">
+                <span class="chapter-index">02 / ACOUSTIC NOZZLE</span>
+                <h2>Fine speaker grilles meets plush silicone seal.</h2>
+                <p>
+                  Each angled sound nozzle is recessed behind a hexagonal
+                  micro-perforated acoustic grille and wrapped in soft-touch
+                  translucent matte silicone—engineered for passive isolation
+                  and effortless all-day comfort.
+                </p>
+                <ul class="chapter-specs">
+                  <li><span>Ear Tip</span><strong>Soft-Touch Medical-Grade Silicone</strong></li>
+                  <li><span>Mesh</span><strong>Laser-Etched Dual Acoustic Grilles</strong></li>
+                </ul>
+              </article>
+
+              <article class="story-chapter scroll-beat" data-chapter="3">
+                <span class="chapter-index">03 / CHARGING WELLS</span>
+                <h2>Contoured magnetic wells with gold contacts.</h2>
+                <p>
+                  Lift either earbud out of its sculpted stem channel to reveal
+                  spring-loaded gold PVD charging pins inside the base and split
+                  metallic contact rings at the tip of every stem.
+                </p>
+                <ul class="chapter-specs">
+                  <li><span>Contacts</span><strong>Gold PVD Stem Rings &amp; Pogo Pins</strong></li>
+                  <li><span>Lid Liner</span><strong>Dual Concave Acoustic Pockets</strong></li>
+                </ul>
+              </article>
+
+              <article class="story-chapter scroll-beat" data-chapter="4">
+                <span class="chapter-index">04 / POWER &amp; TELEMETRY</span>
+                <h2>USB-C underneath. Ambient status LED upfront.</h2>
+                <p>
+                  Centered along the flattened base sits a chamfered metallic
+                  USB-C receptacle with a 12-pin contact tongue. On the front
+                  face, a flush micro-diffused indicator light communicates
+                  charge and pairing status at a glance.
+                </p>
+                <ul class="chapter-specs">
+                  <li><span>Port</span><strong>Reinforced Metallic USB-C Bottom Port</strong></li>
+                  <li><span>Indicator</span><strong>Dual-State Emerald / Amber LED</strong></li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right Sticky Interactive 3D Stage -->
+          <div class="stage-column">
+            <div class="sticky-stage">
+              <div class="stage-hud-top">
+                <div class="stage-status-chip">
+                  <span class="status-pulse"></span>
+                  <span id="stage-chapter-label">3D STUDIO · HERO VIEW</span>
+                </div>
+                <div class="stage-hud-buttons">
+                  <button id="btn-hotspots" class="hud-pill active" type="button">
+                    Hotspots
+                  </button>
+                  <button id="btn-autorotate" class="hud-pill" type="button">
+                    Auto-Orbit
+                  </button>
+                  <button id="btn-zoom-in" class="hud-icon" type="button" title="Zoom In">+</button>
+                  <button id="btn-zoom-out" class="hud-icon" type="button" title="Zoom Out">−</button>
+                </div>
+              </div>
+
+              <div id="viewer-canvas" class="viewer-canvas"></div>
+              <div id="hotspot-layer" class="hotspot-layer"></div>
+
+              <div class="stage-hud-bottom">
+                <div class="camera-presets" role="group" aria-label="3D Camera Presets">
+                  <button class="preset-btn active" data-preset="hero" type="button">Hero</button>
+                  <button class="preset-btn" data-preset="open" type="button">Inside</button>
+                  <button class="preset-btn" data-preset="earbud" type="button">Macro</button>
+                  <button class="preset-btn" data-preset="usbc" type="button">USB-C</button>
+                  <button class="preset-btn" data-preset="hinge" type="button">Hinge</button>
+                  <button class="preset-btn" data-preset="closed" type="button">Closed</button>
+                </div>
+                <p class="stage-hint">
+                  Drag to orbit · Click lid or earbuds · Scroll page to animate
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           KEY FEATURES BENTO GRID
+           =================================================================== -->
+      <section id="features" class="features-section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-eyebrow">KEY FEATURES</span>
+            <h2>Every detail, tactile and deliberate.</h2>
+          </div>
+
+          <div class="bento-grid">
+            <div class="bento-card bento-wide">
+              <span class="bento-tag">01 · ERGONOMICS</span>
+              <h3>Featherweight acoustic architecture</h3>
+              <p>
+                Sculpted to sit flush in the concha with zero outward pressure.
+                Three sizes of soft-touch matte silicone tips adapt seamlessly
+                to your ear geometry.
+              </p>
+              <div class="bento-metric-row">
+                <div><strong>4.8 g</strong><span>Per Earbud</span></div>
+                <div><strong>IP55</strong><span>Sweat &amp; Dust</span></div>
+                <div><strong>104°</strong><span>Lid Hinge Angle</span></div>
+              </div>
+            </div>
+
+            <div class="bento-card">
+              <span class="bento-tag">02 · FINISHES</span>
+              <h3>Three architectural tones</h3>
+              <p>
+                Available in matte Cream White, pastel Mint Green, and deep
+                Dark Gray with matched silicone tips and brushed metal hardware.
+              </p>
+              <div class="mini-swatch-preview">
+                <span class="mini-dot" style="background:#f2ede2" title="Cream White"></span>
+                <span class="mini-dot" style="background:#a8d5be" title="Mint Green"></span>
+                <span class="mini-dot" style="background:#343840" title="Dark Gray"></span>
+              </div>
+            </div>
+
+            <div class="bento-card">
+              <span class="bento-tag">03 · CHARGING</span>
+              <h3>USB-C &amp; quick top-up</h3>
+              <p>
+                Ten minutes in the pebble case delivers up to 3 hours of
+                playback via gold-plated stem contacts and bottom USB-C.
+              </p>
+              <div class="bento-stat"><strong>38 hrs</strong><span>Total Case Reserve</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           TECHNOLOGY & ACOUSTIC ENGINEERING (DARK CONTRAST BAND)
+           =================================================================== -->
+      <section id="technology" class="tech-section">
+        <div class="container">
+          <div class="tech-layout">
+            <div class="tech-copy">
+              <span class="section-eyebrow light">ACOUSTIC TECHNOLOGY</span>
+              <h2>Engineered from the micron out.</h2>
+              <p>
+                A custom 11 mm titanium-coated dynamic transducer pairs with
+                three high-SNR MEMS microphones per earbud—eliminating up to
+                48 dB of ambient noise in real time without coloring the vocal
+                midrange.
+              </p>
+
+              <div class="acoustic-modes" role="tablist" aria-label="Acoustic Modes">
+                <button class="mode-tab active" data-mode="anc" type="button">
+                  Hybrid ANC (48 dB)
+                </button>
+                <button class="mode-tab" data-mode="transparency" type="button">
+                  Natural Transparency
+                </button>
+                <button class="mode-tab" data-mode="studio" type="button">
+                  Studio Reference EQ
+                </button>
+              </div>
+
+              <p id="mode-description" class="mode-description">
+                Feedforward and feedback microphones sample external sound
+                48,000 times per second to cancel low-frequency cabin and street
+                rumble before it reaches the silicone seal.
+              </p>
+            </div>
+
+            <div class="tech-visualizer-card">
+              <div class="visualizer-header">
+                <span class="mono-tag">REAL-TIME DSP RESPONSE</span>
+                <span id="mode-badge" class="mode-badge">−48 dB ISOLATION</span>
+              </div>
+              <svg id="acoustic-svg" class="acoustic-svg" viewBox="0 0 520 220" aria-hidden="true">
+                <defs>
+                  <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#a8d5be" />
+                    <stop offset="50%" stop-color="#f3efe6" />
+                    <stop offset="100%" stop-color="#6ee7b7" />
+                  </linearGradient>
+                </defs>
+                <!-- Subtle grid -->
+                <line x1="20" y1="110" x2="500" y2="110" stroke="rgba(255,255,255,0.1)" stroke-dasharray="4 4" />
+                <line x1="20" y1="55" x2="500" y2="55" stroke="rgba(255,255,255,0.05)" />
+                <line x1="20" y1="165" x2="500" y2="165" stroke="rgba(255,255,255,0.05)" />
+                <path
+                  id="ambient-wave"
+                  d="M20,110 Q90,45 160,110 T300,110 T440,110 T500,110"
+                  fill="none"
+                  stroke="rgba(255,255,255,0.22)"
+                  stroke-width="2"
+                />
+                <path
+                  id="signal-wave"
+                  d="M20,110 Q90,92 160,110 T300,110 T440,110 T500,110"
+                  fill="none"
+                  stroke="url(#waveGrad)"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <div class="tech-metrics">
+                <div><strong>11 mm</strong><span>Titanium Driver</span></div>
+                <div><strong>0.08%</strong><span>Total Harmonic Distortion</span></div>
+                <div><strong>BT 5.4</strong><span>24-bit / 96 kHz Lossless</span></div>
+                <div><strong>42 ms</strong><span>Ultra-Low Latency</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           LIFESTYLE VISUALS & FINISH GALLERY
+           =================================================================== -->
+      <section id="lifestyle" class="lifestyle-section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-eyebrow">IN THE WORLD</span>
+            <h2>Designed to disappear into your routine.</h2>
+          </div>
+
+          <div class="lifestyle-grid">
+            <figure class="lifestyle-card lifestyle-large">
+              <img
+                src="/images/lifestyle-stone.jpg"
+                alt="Matte cream-white AuraPods Studio earbuds and open pebble charging case on natural travertine stone"
+                loading="lazy"
+              />
+              <figcaption>
+                <span class="caption-title">Cream White · Morning Studio</span>
+                <span class="caption-sub">Warm matte polymer calibrated to natural surfaces.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="lifestyle-card">
+              <img
+                src="/images/lifestyle-desk.jpg"
+                alt="Mint green and dark gray AuraPods pebble charging cases on an architectural slate desk"
+                loading="lazy"
+              />
+              <figcaption>
+                <span class="caption-title">Mint Green &amp; Dark Gray · Workspace</span>
+                <span class="caption-sub">Soft pastel mint and deep graphite anodized finishes.</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Interactive Finish Switcher Strip -->
+          <div class="finish-strip">
+            <button class="finish-tile active" data-finish="white" type="button">
+              <span class="finish-swatch" style="background:#f2ede2"></span>
+              <div>
+                <strong>Cream White</strong>
+                <span>Matte warm alabaster shell · Matching silicone tips</span>
+              </div>
+            </button>
+            <button class="finish-tile" data-finish="mint" type="button">
+              <span class="finish-swatch" style="background:#a8d5be"></span>
+              <div>
+                <strong>Mint Green</strong>
+                <span>Soft sage-mint matte shell · Brushed silver hinge</span>
+              </div>
+            </button>
+            <button class="finish-tile" data-finish="gray" type="button">
+              <span class="finish-swatch" style="background:#343840"></span>
+              <div>
+                <strong>Dark Gray</strong>
+                <span>Deep graphite shell · Gold charging contacts</span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           PRODUCT SPECIFICATIONS & 3D ASSET DOWNLOADS
+           =================================================================== -->
+      <section id="specs" class="specs-section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-eyebrow">TECHNICAL SPECIFICATIONS</span>
+            <h2>Built to studio tolerances.</h2>
+          </div>
+
+          <div class="specs-grid">
+            <div class="spec-group">
+              <h3>Audio &amp; Drivers</h3>
+              <dl>
+                <div><dt>Transducer</dt><dd>11 mm custom titanium-diaphragm dynamic driver</dd></div>
+                <div><dt>Frequency Range</dt><dd>10 Hz – 40,000 Hz</dd></div>
+                <div><dt>Noise Control</dt><dd>48 dB Hybrid ANC + Adaptive Transparency</dd></div>
+                <div><dt>Grilles</dt><dd>Dual fine perforated inner &amp; outer acoustic meshes</dd></div>
+              </dl>
+            </div>
+
+            <div class="spec-group">
+              <h3>Case &amp; Charging</h3>
+              <dl>
+                <div><dt>Form Factor</dt><dd>60.8 × 45.2 × 21.8 mm rounded pebble shell</dd></div>
+                <div><dt>Hinge</dt><dd>Precision brushed metal 104° articulated hinge</dd></div>
+                <div><dt>Charging Port</dt><dd>Bottom recessed USB-C + wireless Qi2</dd></div>
+                <div><dt>Battery Life</dt><dd>8.5 hrs earbuds / 38 hrs total with case</dd></div>
+              </dl>
+            </div>
+
+            <div class="spec-group">
+              <h3>Materials &amp; I/O</h3>
+              <dl>
+                <div><dt>Shell Finish</dt><dd>Bead-blasted matte polymer (White / Mint / Gray)</dd></div>
+                <div><dt>Ear Tips</dt><dd>Soft-touch translucent matte silicone (S / M / L)</dd></div>
+                <div><dt>Contacts</dt><dd>Gold PVD stem contact rings &amp; pogo pins</dd></div>
+                <div><dt>Indicator</dt><dd>Front micro-diffused emerald / amber LED</dd></div>
+              </dl>
+            </div>
+
+            <div class="spec-group">
+              <h3>3D Ecommerce Assets (.GLB)</h3>
+              <dl>
+                <div>
+                  <dt>Cream White</dt>
+                  <dd><a href="/models/aurapods-white.glb" download>Download aurapods-white.glb</a></dd>
+                </div>
+                <div>
+                  <dt>Mint Green</dt>
+                  <dd><a href="/models/aurapods-mint.glb" download>Download aurapods-mint.glb</a></dd>
+                </div>
+                <div>
+                  <dt>Dark Gray</dt>
+                  <dd><a href="/models/aurapods-gray.glb" download>Download aurapods-gray.glb</a></dd>
+                </div>
+                <div>
+                  <dt>Live Export</dt>
+                  <dd><button id="btn-specs-export" class="inline-link-btn" type="button">Export Current 3D State</button></dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================================================
+         GLOBAL BRAND FOOTER
+         ===================================================================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="nav-brand">
+              <svg class="brand-emblem" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="14" cy="14" r="4.5" fill="currentColor" />
+              </svg>
+              <span class="brand-wordmark">AURA</span>
+            </div>
+            <p>
+              Precision personal audio instruments crafted in Zurich &amp;
+              Tokyo. Designed for quiet focus everywhere.
+            </p>
+            <form id="newsletter-form" class="newsletter-form">
+              <input
+                id="newsletter-email"
+                type="email"
+                placeholder="Enter email for release notes"
+                required
+                aria-label="Email address"
+              />
+              <button type="submit">Join</button>
+            </form>
+            <p id="newsletter-feedback" class="newsletter-feedback" aria-live="polite"></p>
+          </div>
+
+          <div class="footer-columns">
+            <div>
+              <h4>Products</h4>
+              <ul>
+                <li><a href="#overview">AuraPods Studio</a></li>
+                <li><a href="#lifestyle">Cream White Edition</a></li>
+                <li><a href="#lifestyle">Mint Green Edition</a></li>
+                <li><a href="#lifestyle">Dark Gray Edition</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>Engineering</h4>
+              <ul>
+                <li><a href="#highlights">Pebble Case &amp; Hinge</a></li>
+                <li><a href="#technology">Hybrid ANC DSP</a></li>
+                <li><a href="#specs">USB-C Architecture</a></li>
+                <li><a href="#specs">3D GLB Assets</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>Company</h4>
+              <ul>
+                <li><a href="#overview">Design Studio</a></li>
+                <li><a href="#technology">Acoustic Lab</a></li>
+                <li><a href="#specs">Sustainability</a></li>
+                <li><a href="#specs">Support</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 AURA Acoustics AG. All rights reserved.</span>
+          <div class="footer-legal">
+            <a href="#specs">Privacy</a>
+            <a href="#specs">Terms</a>
+            <a href="#specs">Warranty</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
